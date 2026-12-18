@@ -20,10 +20,10 @@ const rush = () => {
         >
           <h3 style={{ margin: '0 0 10px 0', color: '#7f1d1d' }}>Rush Contact</h3>
           <p style={{ margin: 0, fontSize: '1.1rem', fontWeight: 700, color: '#111827' }}>
-            Jason Klutho - Computer Engineering '27
+            Will Keyes - Aerospace Engineering '28
           </p>
-          <a href="tel:3148358255" style={{ display: 'inline-block', marginTop: '4px', color: '#1f2937', fontWeight: 600, textDecoration: 'none' }}>
-            (314) 835-8255
+          <a href="tel:9376810514" style={{ display: 'inline-block', marginTop: '4px', color: '#1f2937', fontWeight: 600, textDecoration: 'none' }}>
+            (937) 681-0514
           </a>
         </div>
         <RushForm />
