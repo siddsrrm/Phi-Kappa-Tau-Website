@@ -5,41 +5,41 @@ export const ContactUs = () => {
   const contacts = [
     {
       role: "President",
-      people: [{ name: "Easton Clark", major: "Aerospace Engineering '28", phone: "(507) 217-9968", email: "president.phitaupurdue@gmail.com" }]
+      people: [{ name: "Solomon Wakin", major: "Physics, Philosophy '29", phone: "(650) 304-7054", email: "president.phitaupurdue@gmail.com" }]
     },
     {
       role: "Vice President",
-      people: [{ name: "Brendan Costello", major: "Mechanical Engineering '28" }]
+      people: [{ name: "Amit Chathoth", major: "Data Science '27" }]
     },
     {
       role: "Treasurer",
-      people: [{ name: "Michael Ricks", major: "Geology and Geophysics '28", email: "treasurer.phitaupurdue@gmail.com" }]
+      people: [{ name: "Dhruv Ghosh", major: "Computer Engineering '29", email: "treasurer.phitaupurdue@gmail.com" }]
     },
     {
       role: "Risk Manager",
-      people: [{ name: "Nick Castellana", major: "Chemical Engineering '28"}]
+      people: [{ name: "Colin Manzuk", major: "Engineering '30"}]
     },
     {
       role: "House Manager",
-      people: [{ name: "Evan Bucklew", major: "Mechanical Engineering '28"}]
+      people: [{ name: "Michael Ballinger", major: "Biology (Pre-Med) '30"}]
     },
     {
       role: "Alumni Relations",
-      people: [{ name: "Matthew Rodgers", major: "Electrical Engineering '28"}]
+      people: [{ name: "Steve Roehrig", major: "Engineering '30"}]
     },
     {
       role: "Recruitment",
       people: [
-        { name: "Jason Klutho", major: "Computer Engineering '27", phone: "(314) 835-8255" },
+        { name: "Alex Brugh", major: "Mechanical Engineering '28", phone: "(317) 438-1893" },
       ]
     },
     {
       role: "Philanthropy",
-      people: [{ name: "Alex Colucci", major: "Mechanical Engineering '29"}]
+      people: [{ name: "Tommy Devost", major: "Engineering '30"}]
     },
     {
       role: "Scholarship",
-      people: [{ name: "Nick Van Wagner", major: "Computer Science, Data Science '28"}]
+      people: [{ name: "Thomas Rosner", major: "Engineering '30"}]
     }
   ]
 
